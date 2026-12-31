@@ -19,6 +19,17 @@ const projects = [
     liveUrl: "https://kskcolle.be",
   },
   {
+    title: "Starfarer",
+    description:
+      "An interactive 3D solar system in the browser, where you can compare the planets, visit their major moons and experiment with gravity.",
+    longDescription:
+      "Starfarer is an interactive 3D solar system for secondary and higher education. You can view the planets side by side, click one to discover its characteristics and major moons, or switch to a view around the Sun with the orbits at true scale. That view runs on a live N-body simulation, so changing the speed, a planet's mass or the strength of gravity immediately shows what happens to the orbits. The facts and figures are based on sources such as NASA, JPL and ESA, and the interface is available in seven languages. It is built with TypeScript, Babylon.js and Vite as a fully static site with no backend, deployed automatically to GitHub Pages.",
+    image: "/projects/starfarer.png",
+    technologies: ["TypeScript", "Babylon.js", "Vite", "CSS"],
+    liveUrl: "https://starfarer.jessevdonck.com",
+    githubUrl: "https://github.com/Jessevdonck/starfarer",
+  },
+  {
     title: "Kingdomino",
     description:
       "A digitalized version of the popular board game Kingdomino, developed as a group project during my first year of college.",
