@@ -30,6 +30,26 @@ const projects = [
     githubUrl: "https://github.com/Jessevdonck/starfarer",
   },
   {
+    title: "Brollo",
+    description:
+      "A free desktop app that finds photos, and the exact moment in a video, by typing what you remember. Everything runs on your own computer.",
+    longDescription:
+      "Brollo is a desktop app for Windows and Mac that searches your own photos and videos by what they show. Type something like 'hiking in the forest' and it finds the matching photos, or opens a video at the right moment. You can also filter by date and place, and optionally search by people or by words spoken in a video. All search models run locally, so photos never leave the computer, there is no account, and files are never changed. The backend is written in C# with ASP.NET Core and runs the SigLIP 2 model through ONNX Runtime, with SQLite for the index, FFmpeg for reading videos and Whisper for speech. The interface is built with Angular. Brollo is open source.",
+    image: "/projects/brollo.png",
+    imagePosition: "left top",
+    technologies: [
+      "C#",
+      ".NET",
+      "Angular",
+      "TypeScript",
+      "ONNX Runtime",
+      "SQLite",
+      "FFmpeg",
+    ],
+    liveUrl: "https://brollo.jessevdonck.com",
+    githubUrl: "https://github.com/Jessevdonck/brollo",
+  },
+  {
     title: "Kingdomino",
     description:
       "A digitalized version of the popular board game Kingdomino, developed as a group project during my first year of college.",

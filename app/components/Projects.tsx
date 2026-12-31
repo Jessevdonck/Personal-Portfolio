@@ -17,6 +17,7 @@ type Project = {
   title: string;
   description: string;
   image: string;
+  imagePosition?: string;
   longDescription?: string;
   technologies: string[];
   githubUrl?: string;
@@ -55,6 +56,7 @@ function ProjectCard({
               : "(max-width: 1024px) 100vw, 33vw"
           }
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+          style={{ objectPosition: project.imagePosition }}
           quality={90}
         />
 
@@ -139,6 +141,7 @@ function ProjectDialogContent({ project }: { project: Project }) {
         width={2000}
         height={1000}
         className="w-full h-56 sm:h-64 object-cover rounded-lg mb-4"
+        style={{ objectPosition: project.imagePosition }}
         quality={100}
       />
       <DialogHeader>
